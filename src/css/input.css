@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+#app-loading-overlay{
+  display: block;
+}
